@@ -1,0 +1,733 @@
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+} 
+body{
+    margin-top: 60px;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-timeline: 3s;
+}
+#navigation h1{
+    font-size: 35px;
+    font-weight: 700;
+    top: 0;
+   margin-top: 0;
+   margin-left: 0;
+}
+#navbar{
+    width: 430px;
+    padding: 15px;
+    display: flex;
+    gap: 65px;
+    background-blend-mode: darken;   
+    border-radius: 20px;
+    border-color: black;
+    border-width: 0.7px;
+    margin-left: 285px;
+    opacity: 50;
+    border-style: solid;
+    font-size: 13px;
+}
+#navigation{
+    display: flex;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 4;
+    position:fixed;
+    z-index: 999;
+    top: 0;
+    background: linear-gradient(0.25turn, #eeaeca, #94e3e9);
+    padding: 8px;
+    width: 100%
+
+}
+#box1 #hello img{
+    width: 250px;
+    border-radius: 100%;
+    margin-left: 630px;
+    margin-top: 80px;
+    transition: all 0.8s;
+    position:static;;
+}
+#box1 p{
+    width: 900px;
+    justify-content: center;
+    margin-left: 320px;
+    font-size: 15px;
+    margin-top: 10px;
+    text-align: center;
+}
+#box1 h2{
+    font-size: 29px;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-left: 430px;
+
+}
+#box1 h2 span{
+    color: cadetblue;
+}
+#skills{
+    display: flex;
+    gap: 60px;
+    margin-left: 75px;
+    margin-top: 500px;
+    z-index: 5;
+    position: absolute;
+}
+#skills div{
+    background-color: rgb(153, 218, 219);
+    padding: 20px;
+    border-radius: 10px;
+    transition: all 0.8s;
+    cursor: pointer;
+    box-shadow: 5px 5px 2px gray;
+}
+#skills div img{
+    width: 100px;
+    transition: all 0.5s;
+}
+#skills div #pega{
+    margin-top: 15px;
+    transition: all 0.5s;
+}
+#skills div #sql{
+    height: 95px;
+    width: 100px;
+    transition: all 0.5s;
+}
+#skills h2{
+    font-size: 15px;
+    margin-top: 8px;
+    margin-left: 13px;
+    font-weight: 500;
+}
+#skills div:hover{
+    background-color: black;
+    color: white;
+    text-shadow: 2px white;
+}
+#navbar li {
+    transition: all 0.7s;
+    font-size:small;
+    font-weight: 600;
+    list-style-type:none;
+}
+#navbar a{
+    color: black;
+    text-decoration: none;
+}
+
+#navbar li :focus{
+    scale: 115%;
+}
+
+
+#box1 h1{
+    font-size: 20px;
+
+}
+#theme #button1{
+    background-blend-mode: lighten;
+    padding-left: 25px;
+    padding-right: 9px;
+    margin-left: 370px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 150px;
+    height: 40px;
+    gap: 5px;
+    border-style:solid;
+    border-width: 0.7px;
+    border-color: black;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: inset;
+    transition: all 0.5s;
+}
+#box2 button:hover{
+    background-color: black;
+    color: white;
+}    
+#theme img{
+    width: 10px;
+    margin-right: 18px;
+}
+#theme{
+    display: flex;
+}
+#theme #button1:hover{
+    background-color: black;
+    color: white;
+}
+#more{
+    margin-left: 380px;
+    margin-top: 20px;
+}
+#box1 #hello p{
+    margin-left: -390px;
+    margin-top: 160px;
+    display: none;
+}
+#box1 #hello{
+    display: flex;
+    gap: 20px;
+    
+}
+#box1 #hello #hi{
+    width: 15px;
+    margin-left: 0px;
+    display: none;
+}
+#box1 #hello img:hover{
+    scale: 110%;
+    filter: drop-shadow(2px 2px 40px black);
+}
+#skills img:hover{
+    scale: 112%;
+}
+#firstbackround{
+    position: absolute;
+    z-index: 1;
+    opacity: 0.5;
+    left: 0;
+    right: 0;
+    width: 100%;
+    top: 0;
+}
+#box1{
+    z-index: 3;
+    position: absolute;
+}
+#secondbackround{
+    position: absolute;
+    opacity: 0.5;
+    z-index: 1;
+    left: 0;
+    right: 0;
+    width: 100%;
+    top: 855px;
+
+}
+#box2{
+    position: absolute;
+    z-index: 1;
+   
+}
+#box2 #workintro{
+    padding-left: 380px;
+    margin-top: 840px;
+    justify-content: center;
+}
+#box2 #workintro p{
+    width: 750px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin-top: 15px;
+    text-align: center;
+}
+#box2 #workintro h2{
+   
+    font-size: 40px;
+    margin-top: 10px;
+    padding-left: 220px;
+}
+.appear{
+    animation: animationonscroll linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+.appear1{
+    animation: animationonscroll1 linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+.appear2{
+    animation: animationonscroll2 2s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+    transition: all 2s;
+}
+.appear3{
+    animation: animationonscroll3  linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+.appear4{
+    animation: animationonscroll4  linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 0%;
+}
+@keyframes animationonscroll{
+    from{scale: 0.5; opacity: 0.8;}
+    to{scale: 1; opacity: 1;}
+  
+}
+@keyframes animationonscroll1{
+    from {transform: translate(-100%);}
+    to{transform: translate(0%);}
+  
+}
+@keyframes animationonscroll2{
+    from {transform: translate(100%);}
+    to{transform: translate(0%);}
+  
+}
+@keyframes animationonscroll3{
+    from {transform: translate(-100%);}
+    to{transform: translate(0%);}
+  
+}
+@keyframes animationonscroll4{
+    from {transform: translate(0%);}
+    to{transform: translate(-100%);}
+  
+}
+
+#box2 #works{
+    display:flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 200px;
+    margin-top: 15px;
+    position: absolute;
+    z-index: 9999;
+    left: 20pxpx;
+    top: 990px;
+}
+#box2 #works2{
+    margin-top: 30px;
+    display:flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 200px;
+    position: absolute;
+    z-index: 9999;
+    left: 600px;
+    top: 990px;
+}
+#box2 #works img{
+    width: 500px;
+    transition: all 0.8s;
+    box-shadow: 13px 13px 5px gray;
+}
+#box2 #works2 img{
+    width: 500px;
+    transition: all 0.8s;
+    box-shadow: 13px 13px 5px gray;
+}
+#box2 h3{
+    font-weight: 500;
+    font-size: small;
+    margin-top: 10px;
+}
+#box2 img:hover{
+    scale: 90%;
+}
+#box2 #works div:hover{
+    background-blend-mode: lighten;
+}
+#box2 #works2 div:hover{
+    background-blend-mode: lighten;
+}
+#aboutme{
+    margin-top: 1700px;
+    position: absolute;
+    z-index: 555;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+#aboutme img{
+    margin-left: 0px;
+    filter: drop-shadow(60px 60px 150px rgb(255, 255, 255));
+}
+#backround3{
+    z-index: 1; 
+    opacity: 0.8; 
+    width: 100%; 
+    position: absolute; 
+    margin-top: 1650px;
+}
+#aboutme #about{
+    width: 800px;
+    height: 600px;
+    background-blend-mode: lighten;
+    padding: 15px;
+    margin-top: 80px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+#aboutme #about h3{
+    font-size: 35px;
+}
+#aboutme #about h3 span{
+    color:cadetblue;
+}
+#aboutme #about p{
+    margin-top: 12px;
+}
+#studies{
+    justify-content: center;
+}
+#aboutme #about #studies{
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+    margin-top: 15px;
+    display: block;
+    box-shadow: 10px 10px 20px black;
+}
+#aboutme #about #studies p span{
+    color:firebrick;
+    font-size: 15px;
+    font-weight: 600px;
+    font-family: "Poppins", sans-serif;
+
+}
+#aboutme #download #download1{
+    background-color: white;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    margin-left: 40px;
+    border-radius: 25px;
+    width: 150px;
+    height: 40px;
+    border-style:solid;
+    border-width: 0.7px;
+    border-color: black;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 2px 2px 2px black;
+    transition: all 0.5s;
+    outline: none;
+    width: 150px;
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+
+}
+#aboutme #download{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+#aboutme #download #download1:hover{
+    background-color: black;
+    color: white;
+    scale: 95%;
+    box-shadow: 2px 2px 1px gray;
+}
+
+#aboutme #download a img{
+    transition: all 0.7s;
+
+}
+#aboutme #download a img:hover{
+    scale: 95%;
+    box-shadow: 1px 1px 15px black;
+}
+#backround4{
+    z-index: 1; 
+    opacity: 0.8; 
+    width: 100%; 
+    position: absolute; 
+    margin-top: 2505px;
+}
+#contact #contactdetails{
+    position: absolute;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2700px;
+    margin-left: 600px;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+#contact #contactdetails #name{
+    color: black;
+    font-size: medium;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+    background: none;
+    border-radius: 19px;
+    border-width: 2px;
+    border-style: solid;
+    border-color:black;
+    width: 350px;
+    height: 50px;
+    outline: none;
+    box-shadow: 2px 2px 7px black;
+    transition: all 0.5s;
+    padding-left: 8px;
+    padding-top: 3px;
+
+}
+#contact #contactdetails #mail{
+    color: black;
+    font-size: medium;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+    background: none;
+    border-radius: 19px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    width: 350px;
+    height: 50px;
+    outline: none;
+    box-shadow: 2px 2px 7px black;
+    transition: all 0.5s;
+    padding-left: 8px;
+    padding-top: 3px;
+}
+#contact #contactdetails #query{
+    color: black;
+    font-size: medium;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+    background: none;
+    border-radius: 19px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    width: 350px;
+    height: 180px;
+    outline: none;
+    box-shadow: 2px 2px 7px black;
+    transition: all 0.5s;
+    padding-left: 8px;
+    padding-top: 10px;
+}
+#contact #contactdetails button{
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.5s;
+    box-shadow: 2px 2px 2px black;
+}
+#contact #contactdetails h2{
+    margin-top: 18px;
+    font-size:medium
+}
+#contact #contactdetails button:hover{
+    background-color: black;
+    scale: 95%;
+    color: white;
+}
+#contact #contactdetails #mail:hover{
+    box-shadow: none;
+}
+#contact #contactdetails #name:hover{
+    box-shadow: none;
+}
+#contact #contactdetails #query:hover{
+    box-shadow: none;
+}
+#contact #contactdetails h1{
+    margin-bottom: 30px;
+    font-size:40px;
+    color:black;
+    border-bottom: 2px solid black;
+    width: fit-content;
+}
+#contact #contactdetails #name::placeholder{
+    color: black;
+    font-size: small;
+    font-weight: 400px;
+    padding-left: 8px;
+    padding-top: 3px;
+}
+#contact #contactdetails #mail::placeholder{
+    color: black;
+    font-size: small;
+    font-weight: 400px;
+    padding-left: 8px;
+    padding-top: 3px;
+}
+#contact #contactdetails #query::placeholder{
+    color: black;
+    font-size: small;
+    font-weight: 400px;
+    padding-left: 8px;
+    padding-top: 3px;
+}
+#wrapper{
+    display: flex;
+    width: 240px;
+    flex-direction: row;
+    position: absolute;
+    z-index: 555;
+    margin-top: 2460px;
+    margin-left: 680px;
+    scroll-behavior: smooth;
+    gap: 10px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    transition: all 0.5s;
+    cursor: pointer;
+    box-shadow: 2px 2px 90px black;
+    border-radius: 20px;
+}
+#wrapper::-webkit-scrollbar{
+    display: none;
+}
+
+#wrapper .slider{
+    scroll-snap-align: center;
+    width: 240px;
+    background-color:lightyellow;
+    padding: 20px;
+    border-radius: 20px;
+    border-width: 3px;
+    border-color: black;
+    border-style: solid;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    
+    
+}
+#wrapper .slider h2{
+    font-size: large;
+}
+#wrapper:hover{
+    scale: 105%;
+}
+#moreworks img{
+    width: 100px;
+    
+}
+#box2 button{
+    background-blend-mode: lighten;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: 370px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: fit-content;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    gap: 5px;
+    border-style:solid;
+    border-width: 0.7px;
+    border-color: black;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: inset;
+    transition: all 0.5s;
+    margin-bottom: 29px;
+    position: absolute;
+    z-index: 19999;
+    top: 1600px;
+}
+#moreworks #more1{
+    position: absolute;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    top: 830px;
+    gap: 70px;
+    left: 30px;
+    display: none;
+    text-align: center;
+}
+#moreworks #more2{
+    position: absolute;
+    z-index: 9999;
+    display: flex;
+    top: 830px;
+    gap: 70px;
+    left: 680px;
+    display: none;
+    text-align: center;
+}
+#moreworks #more3{
+    position: absolute;
+    z-index: 9999;
+    top: 830px;
+    gap: 50px;
+    left: 1000px;
+    display: flex;
+    display: none;
+    text-align: center;
+}
+#moreworks #more1 img{
+    width: 600px;
+    box-shadow: 13px 13px 10px gray;
+    transition: all 0.8s;
+}
+#moreworks #more1 img:hover{
+    scale: 95%;
+}
+#moreworks #more2 img{
+    width: 300px;
+    box-shadow: 13px 13px 10px gray;
+    transition: all 0.8s;
+}
+#moreworks #more2 img:hover{
+    scale: 95%;
+}
+#moreworks #more3 #calci{
+    width: 410px;
+    box-shadow: 13px 13px 10px gray;
+    transition: all 0.8s;
+}
+#moreworks #more2 #calci:hover{
+    scale: 95%;
+}
+#moreworks #more3 #notesp{
+    width: 500px;
+    box-shadow: 13px 13px 10px gray;
+    transition: all 0.8s;
+}
+#moreworks #more3 #notesp:hover{
+    scale: 95%;
+}
+#moreworks #more3 img{
+    width: 250px;
+    box-shadow: 13px 13px 10px gray;
+    transition: all 0.8s;
+}
+#moreworks #more3 img:hover{
+    scale: 95%;
+}
+#moreworks h3{
+    font-weight: 700;
+}
+#box2 #back{
+    position: absolute;
+    z-index: 99999;
+    top: 10px;
+    left: 10px;
+}
+
+
+
+
+
+
